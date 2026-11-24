@@ -1,0 +1,25 @@
+name: Check Scripts
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v9
+
+      - name: Run script exercise
+        shell: bash
+        run: bash task-1-script/random-data.sh # this file doesnt even exist, we should use random-data.sh
+        working-directory: ./junior
+
+      - name: Run configuration exercise
+        shell: bash
+        run: bash task-2-configuration/show-service.sh # same problem as before, the file name is wrong, it doesnt exist, we need to change it to show-service.sh
+        
