@@ -22,4 +22,4 @@ jobs:
       - name: Run configuration exercise
         shell: bash
         run: bash task-2-configuration/show-service.sh # same problem as before, the file name is wrong, it doesnt exist, we need to change it to show-service.sh
-        
+        working-directory: ./junior  
